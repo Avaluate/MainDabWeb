@@ -1,3 +1,4 @@
-21 July 2025
-
-Been 2 years since the last MainDab update... the UI has remained the same, besides the fact only WeAreDevs is available. Key system has been bypassed.
+28 November 2026
+• Fixed MainDab refusing to inject if certain files were not present
+• Web server (key system bypass) certificate deleted after usage
+• hosts.txt reverted after usage
