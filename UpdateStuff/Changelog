@@ -1,4 +1,4 @@
 28 November 2026
-• Fixed MainDab refusing to inject if certain files were not present
-• Web server (key system bypass) certificate deleted after usage
-• hosts.txt reverted after usage
+- Fixed MainDab refusing to inject if certain files were not present
+- Web server (key system bypass) certificate deleted after usage
+- hosts.txt reverted after usage
